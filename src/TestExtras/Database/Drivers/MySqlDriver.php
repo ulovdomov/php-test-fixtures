@@ -14,7 +14,7 @@ final class MySqlDriver implements DatabaseDriver
         return 'CREATE DATABASE `' . $databaseName . '` CHARACTER SET utf8mb4 COLLATE utf8mb4_czech_ci';
     }
 
-    public function useDatabase(string $databaseName): string|null
+    public function useDatabase(string $databaseName): string
     {
         return 'USE `' . $databaseName . '`';
     }

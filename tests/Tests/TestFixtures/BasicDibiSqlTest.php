@@ -24,8 +24,8 @@ final class BasicDibiSqlTest extends BaseDatabaseTestCase
     }
 
     /**
-     * @throws MissingServiceException
      * @throws Exception
+     * @throws MissingServiceException
      */
     #[RunInSeparateProcess]
     public function testBasic(): void
