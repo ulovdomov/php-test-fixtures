@@ -47,7 +47,7 @@ services:
     - Tests\Libraries\TestService
 
 extensions:
-    dibi: Dibi\Bridges\Nette\DibiExtension22
+    dibi: Dibi\Bridges\Nette\DibiExtension3
     migrations: Nextras\Migrations\Bridges\NetteDI\MigrationsExtension
     nettrine.dbal: Nettrine\DBAL\DI\DbalExtension
     nettrine.migrations: Nettrine\Migrations\DI\MigrationsExtension
