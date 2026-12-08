@@ -53,7 +53,7 @@ final class TestExtrasExtension extends CompilerExtension
     public function beforeCompile(): void
     {
         $container = $this->getContainerBuilder();
-        /** @var array<string> $config */
+        /** @var array<string, string> $config */
         $config = $this->config;
 
         $migrationDriver = self::$migrationDrivers[$config['migrations']] ?? throw new \LogicException(

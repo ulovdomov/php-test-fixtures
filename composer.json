@@ -14,8 +14,8 @@
   },
   "require-dev": {
     "ulovdomov/php-code-style": "25.9.29.1",
-    "phpstan/phpstan": "^1.11",
-    "phpstan/phpstan-strict-rules": "^1.6",
+    "phpstan/phpstan": "^2.1",
+    "phpstan/phpstan-strict-rules": "^2.0",
     "tracy/tracy": "^2.10",
     "slim/slim": "^4.14",
     "nette/di": ">=2.4.9",
