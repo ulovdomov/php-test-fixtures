@@ -47,7 +47,6 @@ trait ApiTestTrait
 
     private function loadApiTokenFromConfig(): string|null
     {
-        /** @var string $configPath */
         $configPath = \dirname(__DIR__, 6) . '/tests/config/test.neon';
 
         if (!\is_file($configPath)) {
@@ -160,7 +159,7 @@ trait ApiTestTrait
     }
 
     /**
-     * @param array<int|string> $headers
+     * @param array<non-empty-string, array<string>|string> $headers
      */
     private static function createMockServerRequest(
         string $path,

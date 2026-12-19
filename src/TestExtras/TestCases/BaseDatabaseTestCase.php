@@ -58,7 +58,7 @@ abstract class BaseDatabaseTestCase extends BaseDITestCase
                 $this->getDatabaseLayer($container)->dropDatabase();
             });
 
-        } catch (MissingServiceException | \Throwable $e) {
+        } catch (\Throwable $e) {
             throw new \LogicException($e->getMessage(), 0, $e);
         }
     }

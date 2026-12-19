@@ -9,7 +9,7 @@ final class MockServerRequest extends ServerRequest
     public const API_TOKEN = 'abc621417e5d7aa7ad9efa828bc6fdef';
 
     /**
-     * @param array<int|string> $headers
+     * @param array<non-empty-string, array<string>|string> $headers
      */
     public function __construct(
         string $uri,

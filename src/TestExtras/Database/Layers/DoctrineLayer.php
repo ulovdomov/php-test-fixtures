@@ -54,6 +54,7 @@ final class DoctrineLayer implements DatabaseLayer
         if ($useDatabase !== null) {
             $this->connection->executeStatement($useDatabase);
         } else {
+            // @phpstan-ignore constructor.call (reconnect the same instance to the new database)
             $this->connection->__construct(
                 ['dbname' => $this->databaseName] + $this->connection->getParams(),
                 $this->connection->getDriver(),

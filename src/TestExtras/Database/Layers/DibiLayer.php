@@ -54,7 +54,10 @@ final class DibiLayer implements DatabaseLayer
         if ($useDatabase !== null) {
             $this->connection->query($useDatabase);
         } else {
-            $this->connection->__construct(['database' => $this->databaseName] + $this->connection->getConfig());
+            /** @var array<string, mixed> $config */
+            $config = $this->connection->getConfig();
+            // @phpstan-ignore constructor.call (reconnect the same instance to the new database)
+            $this->connection->__construct(['database' => $this->databaseName] + $config);
             $this->connection->disconnect();
         }
     }

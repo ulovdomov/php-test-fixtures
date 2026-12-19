@@ -39,7 +39,7 @@ final class BasicDoctrineTest extends BaseDatabaseTestCase
         $entityManger->flush();
 
         $userId = $user->getId();
-        self::assertIsNumeric($userId);
+        self::assertGreaterThan(0, $userId);
 
         $entityManger->clear();
 

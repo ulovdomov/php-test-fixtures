@@ -21,7 +21,10 @@ parameters:
         uncheckedExceptionClasses:
             - 'LogicException'
             - 'PHPUnit\Framework\Exception'
+            - 'Nette\Neon\Exception'
         checkedExceptionClasses:
             - 'Exception'
+    # No lock file: dependency versions differ across the CI PHP matrix
+    reportUnmatchedIgnoredErrors: false
     ignoreErrors:
         - '#Call to static method boot\(\) on an unknown class App\\Bootstrap\.#'
